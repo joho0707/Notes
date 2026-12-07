@@ -4,7 +4,7 @@
 - **Factors** - 2 or more numbers multiplied together
 - **Product** - the outcome of numbers multiplied together
 
-*Every integer has at least two factors*
+- *Every integer has at least two factors*
 
 **Prime** *integers only have 1 and itself*
 
@@ -12,7 +12,7 @@
 
 ## Prime Factorisation
 
-*Write any integer as a product of its prime factors*
+- *Write any integer as a product of its prime factors*
 
 eg.
 
@@ -45,7 +45,7 @@ $$720 = 2^{4} \times 3^{2} \times 5$$
 
 #### Part 1 - using successive division to find GCD between two integers
 
-*More efficient way of finding gcd/lcm - doesn't involve prime factorisation*
+- *More efficient way of finding gcd/lcm - doesn't involve prime factorisation*
 
 Given 2 integers: $a$ and $b$, where $a > b$, we write them as follows:
 

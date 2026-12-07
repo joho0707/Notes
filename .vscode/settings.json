@@ -1,4 +1,4 @@
 {
-    "files.autoSave": "afterDelay",
-    "workbench.editor.showTabs": "single"
+    "files.autoSave": "off",
+    "workbench.editor.showTabs": "multiple"
 }

@@ -76,3 +76,13 @@ print_name("david");
 ```
 
 ## Using the DOM
+
+-- TODO
+
+# Timers
+
+We can create a timer in JavaScript using the `setInterval()` function.
+
+```js
+var name = setInterval();
+```
