@@ -41,3 +41,21 @@ int number = 23; // creates a new int variable with data 23
 
 int *p = &number; // creates a new pointer variable that points to the address of `number`
 ```
+
+## Dereference Operator
+
+When we want to access the contents of the address a pointer is pointing to, we use the **dereference operator** `*` (aka the indirection operator)
+
+```c
+int num = 10; // create a variable `num`, assign a value to it
+
+int *ptr = &num; // create a pointer pointing to address of `num`
+
+int val = *ptr // note the star `*`; use this to get the value stored at the address
+```
+
+Be careful not to mix up the use of the pointer declaration operator, multiplication operator, and the dereference operator, as they all share the same symbol
+
+## Arrays and Pointers
+
+See [Arrays.md](./Arrays.md#arrays-and-pointers)

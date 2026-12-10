@@ -138,4 +138,37 @@ int array_3[4][3] = {   {1, 2, 3},
                     };
 ```
 
-It's better to display multi-D arrays like this as it helps readers visualise how the array will look like in memory
+It's better to display multi-D arrays like this as it helps readers visualise how the array will look like in memory.
+
+## Arrays and Pointers
+
+Arrays and [Pointers](./Pointers.md) work hand in hand. Essentially, arrays ARE pointers that **point to the previous value**. That's why initialising an array of 5 elements, only inputing 0, fills the rest with 0. **They are pointing to the same 0**
+
+In C, the name of an array is the **same as the memory address of the first element**: `a = &a[0]`
+
+```c
+
+int a[5]; // create array the length of 5 integers
+
+printf("a is %p and &a[0] is %p", a, &a[0]); // these are equivalent
+
+```
+
+### Subscript vs Pointer Notation
+
+We can access an array in two ways:
+
+1. **Subscript notation**:
+    Using the square brackets `[]` to access element at a given index, eg. `a[], a[0], a[i], ...`
+
+2. **Pointer notation**:
+    Using the dereference operator `*` to the access the array, eg. `*a, *(a + 1), *(a + i)`
+
+These two ways are basically the same thing, but knowing the difference between them is important.
+
+```c
+int a[5] = {1, 2, 3, 4, 5};
+
+printf("%d", a[3]); // subscript notation; prints 4
+printf("%d", *(a + 3)); // pointer notation; prints 4
+```

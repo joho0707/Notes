@@ -46,7 +46,7 @@ Considerations for computers as information systems:
 
 ## Information Technology
 
-- **Information Technology (IT)** - the technology involving the development. maintenance, and use of computer systems,
+- **Information Technology (IT)** - the technology involving the development, maintenance, and use of computer systems, software, and networks for the processing and distribution of data
 
 ### Components of ICT
 
@@ -60,5 +60,27 @@ Considerations for computers as information systems:
 
 ## Uses of Computers
 
-- **Convergence**
-- **Microcontrollers**
+- **Microcontroller** - the processor used in an embedded system
+  - Embedded systems are the most basic computers in current use
+  - They are designed for a specific purpose, such as the control of a car engine
+
+- **Convergence** - the process of making computers ubiquitous and merging them with other devices
+  - Washing machines contain computers
+  - Phones contain computers
+  - Computers can emulate phones
+  - Computers can emulate televisions
+
+## Computer Classification
+
+- Smartphones / PDAs (Personal Digital Assistant)
+- Laptops
+- Personal Computers (PC)
+- Workstation
+- Network Computers
+- Mini and Microcomputers
+- Servers
+- Mainframes
+- Supercomputers
+
+## Modern Computers
+
